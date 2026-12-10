@@ -1,0 +1,17 @@
+{
+  "package": "AgriAssist XAI Final Package",
+  "version": "1.0",
+  "modules": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5"
+  ],
+  "x6": "EXCLUDED — SEPARATE MODULE",
+  "status": "FINAL",
+  "files": [
+    "AgriAssist_Unified_XAI.json",
+    "AgriAssist_XAI_Contract.json"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "module": "AgriAssist-XAI",
+  "version": "1.0",
+  "scenario": {
+    "state": "Maharashtra",
+    "district": "Amarawati",
+    "market": "Amarawati",
+    "crop": "Arhar (Tur/Red Gram)(Whole)",
+    "season": "Kharif",
+    "crop_year": 2024,
+    "prediction_date": "2024-12-05",
+    "area_acres": 2.0
+  },
+  "yield": {
+    "prediction": 0.7889029998665483,
+    "unit": "quintal/acre",
+    "explanation": "X1 Yield SHAP"
+  },
+  "market_price": {
+    "prediction": 9303.117692498292,
+    "unit": "Rs./quintal",
+    "historical_records": 940,
+    "explanation": "X2 Market Price SHAP"
+  },
+  "revenue": {
+    "production_quintals": 1.5778059997330967,
+    "gross_revenue_rs": 14678.514911446926,
+    "formula": "Yield × Area × Market Price",
+    "explanation": "X3 Revenue Formula XAI"
+  },
+  "profitability": {
+    "cost_reference_year": 2021,
+    "cultivation_cost_rs": 80771.10540053823,
+    "return_after_cultivation_cost_rs": -66092.59048909131,
+    "roi_percent": -81.82702237556711,
+    "break_even_price_rs_per_quintal": 51192.03844718651,
+    "cost_basis": "Historical C2 cultivation cost",
+    "explanation": "X4 Profitability XAI"
+  },
+  "explainability": {
+    "yield_shap": true,
+    "market_price_shap": true,
+    "revenue_formula_xai": true,
+    "profitability_formula_xai": true,
+    "break_even_xai": true,
+    "marathi_xai": true,
+    "profitability_shap": false
+  },
+  "x6": {
+    "included": false,
+    "status": "Separate What-If module"
+  }
+}

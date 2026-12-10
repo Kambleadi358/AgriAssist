@@ -1,0 +1,20 @@
+{
+  "module": "Revenue",
+  "formula_verified": true,
+  "yield_model_connected": true,
+  "market_model_connected": true,
+  "historical_context_required": true,
+  "leakage_check_passed": true,
+  "scenario_check_passed": true,
+  "negative_yield_blocked": true,
+  "negative_price_blocked": true,
+  "gross_revenue_only": true,
+  "profit_calculated": false,
+  "test": {
+    "yield_quintal_per_acre": 0.7889029998665485,
+    "area_acres": 2.0,
+    "market_price_rs_per_quintal": 9292.790424859852,
+    "production_quintals": 1.577805999733097,
+    "expected_gross_revenue_rs": 14662.220486606151
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "best_model_v2",
+  "preprocessor": "preprocessor_v2",
+  "encoded_features": 710,
+  "categorical_features": 4,
+  "numeric_features": 30,
+  "weather_features": 17,
+  "soil_features": 12,
+  "training_period": "1997-2012",
+  "validation_year": 2013,
+  "final_test_year": 2014,
+  "sparse_holdout_year": 2015,
+  "test_records": 8585,
+  "model_selection_metric": "2013 validation Log R2",
+  "target": "Log1p_Yield"
+}

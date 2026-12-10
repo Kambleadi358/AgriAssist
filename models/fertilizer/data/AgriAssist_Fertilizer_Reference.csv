@@ -1,0 +1,6 @@
+crop,source_crop,reference_year,reference_state,fertilizer_cost_rs_per_hectare,fertilizer_cost_rs_per_acre,records_used,status,cost_basis
+Arhar (Tur/Red Gram)(Whole),Tur (Arhar),2021,Maharashtra,5594.97,2264.2040277375595,1,AVAILABLE,Historical median opr_cost_fertilizer
+Cotton,Cotton,2021,Maharashtra,9691.96,3922.197057119397,1,AVAILABLE,Historical median opr_cost_fertilizer
+Jowar(Sorghum),Jowar,2021,Maharashtra,1582.41,640.3786071296524,1,AVAILABLE,Historical median opr_cost_fertilizer
+Soyabean,Soyabean,2021,Maharashtra,4069.97,1647.0584233286386,1,AVAILABLE,Historical median opr_cost_fertilizer
+Wheat,Wheat,2021,Maharashtra,6515.67,2636.798098543653,1,AVAILABLE,Historical median opr_cost_fertilizer

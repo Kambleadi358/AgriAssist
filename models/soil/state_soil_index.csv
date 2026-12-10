@@ -1,0 +1,33 @@
+state_name,Soil_Quality_Index,Villages_Analyzed,Quality_Class
+Andaman And Nicobar Islands,75.73,224,Good
+Andhra Pradesh,83.54,14021,Excellent
+Arunachal Pradesh,89.6,3218,Excellent
+Assam,84.86,8979,Excellent
+Bihar,87.68,37476,Excellent
+Chhattisgarh,84.42,2919,Excellent
+Goa,80.79,269,Excellent
+Gujarat,82.04,18009,Excellent
+Haryana,72.81,2391,Good
+Himachal Pradesh,72.02,4374,Good
+Jammu And Kashmir,82.3,3080,Excellent
+Jharkhand,86.74,12029,Excellent
+Karnataka,79.47,10127,Good
+Kerala,79.92,1418,Good
+Ladakh,57.88,31,Moderate
+Madhya Pradesh,85.57,37408,Excellent
+Maharashtra,78.2,16317,Good
+Manipur,67.79,25,Good
+Meghalaya,77.82,1419,Good
+Mizoram,36.37,444,Poor
+Nagaland,82.7,459,Excellent
+Odisha,79.82,24184,Good
+Puducherry,66.81,88,Good
+Punjab,58.61,1453,Moderate
+Rajasthan,67.84,26743,Good
+Sikkim,88.89,410,Excellent
+Tamil Nadu,77.76,14238,Good
+Telangana,71.92,598,Good
+Tripura,86.72,716,Excellent
+Uttar Pradesh,80.75,6191,Excellent
+Uttarakhand,82.24,1003,Excellent
+West Bengal,85.95,22210,Excellent

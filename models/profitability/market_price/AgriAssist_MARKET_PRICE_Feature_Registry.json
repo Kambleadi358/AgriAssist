@@ -1,0 +1,56 @@
+{
+  "module": "AgriAssist-XAI Market Price Prediction",
+  "status": "FROZEN",
+  "categorical_features": [
+    "State Name",
+    "District Name",
+    "Market Name",
+    "Commodity",
+    "Variety",
+    "Group"
+  ],
+  "numerical_features": [
+    "Arrivals (Tonnes)",
+    "Year",
+    "Month",
+    "Quarter",
+    "Price_Lag_1",
+    "Price_Lag_3",
+    "Price_Lag_6",
+    "Arrival_Lag_1",
+    "Price_Rolling_Mean_3",
+    "Price_Rolling_Mean_6",
+    "Price_Change_1"
+  ],
+  "feature_columns": [
+    "State Name",
+    "District Name",
+    "Market Name",
+    "Commodity",
+    "Variety",
+    "Group",
+    "Arrivals (Tonnes)",
+    "Year",
+    "Month",
+    "Quarter",
+    "Price_Lag_1",
+    "Price_Lag_3",
+    "Price_Lag_6",
+    "Arrival_Lag_1",
+    "Price_Rolling_Mean_3",
+    "Price_Rolling_Mean_6",
+    "Price_Change_1"
+  ],
+  "raw_feature_count": 17,
+  "encoded_feature_count": 59,
+  "target": "Modal Price (Rs./Quintal)",
+  "historical_features": [
+    "Price_Lag_1",
+    "Price_Lag_3",
+    "Price_Lag_6",
+    "Arrival_Lag_1",
+    "Price_Rolling_Mean_3",
+    "Price_Rolling_Mean_6",
+    "Price_Change_1"
+  ]
+}

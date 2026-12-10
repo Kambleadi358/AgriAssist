@@ -1,0 +1,6 @@
+Crop,N_kg_per_ha,P2O5_kg_per_ha,K2O_kg_per_ha,Condition,Source,N_kg_per_acre,P2O5_kg_per_acre,K2O_kg_per_acre
+Arhar (Tur/Red Gram)(Whole),25,50,25,Irrigated reference,TNAU Red Gram,10.117156674288259,20.234313348576517,10.117156674288259
+Cotton,150,60,60,Hybrid cotton reference,ICAR Kharif Agro-Advisory 2025,60.70294004572955,24.28117601829182,24.28117601829182
+Jowar(Sorghum),90,45,45,Blanket recommendation where soil-test dose unavailable,TNAU Sorghum,36.42176402743773,18.210882013718866,18.210882013718866
+Soyabean,20,80,40,Reference recommendation; soil-test adjustment preferred,TNAU Soybean,8.093725339430607,32.37490135772243,16.187450678861214
+Wheat,150,80,60,"Irrigated, timely-sown reference",ICAR-IARI HD 3226,60.70294004572955,32.37490135772243,24.28117601829182

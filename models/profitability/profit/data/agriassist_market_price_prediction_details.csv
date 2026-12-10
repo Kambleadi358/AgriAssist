@@ -1,0 +1,54 @@
+State Name,District Name,Market Name,Commodity,Variety,Group,Arrivals (Tonnes),Year,Month,Quarter,Predicted_Market_Price
+Maharashtra,Amarawati,Achalpur,Arhar (Tur/Red Gram)(Whole),Other,Pulses,6.9,2024,12,4,8894.712428742936
+Maharashtra,Amarawati,Amarawati,Arhar (Tur/Red Gram)(Whole),Other,Pulses,21.0,2024,12,4,9390.18650948465
+Maharashtra,Amarawati,Amarawati,Arhar (Tur/Red Gram)(Whole),Other,Pulses,45.0,2024,12,4,9506.497661653493
+Maharashtra,Amarawati,Amarawati,Arhar (Tur/Red Gram)(Whole),Other,Pulses,52.5,2024,12,4,9543.413947708686
+Maharashtra,Amarawati,Chandur Bazar,Arhar (Tur/Red Gram)(Whole),Other,Pulses,0.5,2024,12,4,8503.985066016447
+Maharashtra,Amarawati,Chandur Bazar,Arhar (Tur/Red Gram)(Whole),Other,Pulses,0.7,2024,12,4,8503.985066016447
+Maharashtra,Amarawati,Daryapur,Arhar (Tur/Red Gram)(Whole),Other,Pulses,30.0,2024,12,4,9141.241154942803
+Maharashtra,Amarawati,Daryapur,Arhar (Tur/Red Gram)(Whole),Other,Pulses,30.0,2024,12,4,9141.241154942803
+Maharashtra,Amarawati,Amarawati,Cotton,Other,Fibre Crops,4.5,2024,12,4,7126.014899887018
+Maharashtra,Amarawati,Amarawati,Cotton,Other,Fibre Crops,5.4,2024,12,4,7214.908557992942
+Maharashtra,Amarawati,Amarawati,Cotton,Other,Fibre Crops,6.0,2024,12,4,7214.908557992942
+Maharashtra,Amarawati,Daryapur,Cotton,Other,Fibre Crops,30.0,2024,12,4,6945.714758579531
+Maharashtra,Amarawati,Dharni,Cotton,Other,Fibre Crops,4.5,2024,12,4,6123.674120075415
+Maharashtra,Amarawati,Dharni,Cotton,Other,Fibre Crops,7.5,2024,12,4,6130.373861327107
+Maharashtra,Amarawati,Achalpur,Jowar(Sorghum),Other,Cereals,2.8,2024,12,4,2644.612855289996
+Maharashtra,Amarawati,Amarawati,Jowar(Sorghum),Other,Cereals,0.3,2024,12,4,2476.4737502109115
+Maharashtra,Amarawati,Amarawati,Jowar(Sorghum),Other,Cereals,0.3,2024,12,4,2476.4737502109115
+Maharashtra,Amarawati,Amarawati,Jowar(Sorghum),Other,Cereals,0.5,2024,12,4,2476.4737502109115
+Maharashtra,Amarawati,Chandur Bazar,Jowar(Sorghum),Other,Cereals,0.7,2024,12,4,2401.4429017245393
+Maharashtra,Amarawati,Chandur Bazar,Jowar(Sorghum),Other,Cereals,1.2,2024,12,4,2497.0542940937817
+Maharashtra,Amarawati,Shetkari Khushi Bazar,Jowar(Sorghum),Other,Cereals,2.01,2024,12,4,2799.719538345745
+Maharashtra,Amarawati,Achalpur,Soyabean,Other,Oil Seeds,112.9,2024,12,4,4636.932127620043
+Maharashtra,Amarawati,Amarawati,Soyabean,Other,Oil Seeds,956.4,2024,12,4,4715.158581215541
+Maharashtra,Amarawati,Amarawati,Soyabean,Other,Oil Seeds,967.8,2024,12,4,4715.158581215541
+Maharashtra,Amarawati,Amarawati,Soyabean,Other,Oil Seeds,983.1,2024,12,4,4715.158581215541
+Maharashtra,Amarawati,Chandur Bazar,Soyabean,Yellow,Oil Seeds,58.2,2024,12,4,4562.236526302406
+Maharashtra,Amarawati,Chandur Bazar,Soyabean,Yellow,Oil Seeds,71.2,2024,12,4,4562.236526302406
+Maharashtra,Amarawati,Chandur Bazar,Soyabean,Yellow,Oil Seeds,76.9,2024,12,4,4562.236526302406
+Maharashtra,Amarawati,Chandur Railway,Soyabean,Yellow,Oil Seeds,54.5,2024,12,4,4745.729617878657
+Maharashtra,Amarawati,Chandur Railway,Soyabean,Yellow,Oil Seeds,58.5,2024,12,4,4745.729617878657
+Maharashtra,Amarawati,Daryapur,Soyabean,Yellow,Oil Seeds,300.0,2024,12,4,4676.6456003675985
+Maharashtra,Amarawati,Daryapur,Soyabean,Yellow,Oil Seeds,550.0,2024,12,4,4680.185761567209
+Maharashtra,Amarawati,Dhamngaon-Railway,Soyabean,Yellow,Oil Seeds,190.0,2024,12,4,4584.344482649057
+Maharashtra,Amarawati,Dhamngaon-Railway,Soyabean,Yellow,Oil Seeds,245.0,2024,12,4,4562.869310752943
+Maharashtra,Amarawati,Morshi,Soyabean,Other,Oil Seeds,150.2,2024,12,4,4705.865093681088
+Maharashtra,Amarawati,Nandgaon Khandeshwar,Soyabean,Yellow,Oil Seeds,45.9,2024,12,4,4716.101970229721
+Maharashtra,Amarawati,Nandgaon Khandeshwar,Soyabean,Yellow,Oil Seeds,74.0,2024,12,4,4716.101970229721
+Maharashtra,Amarawati,Nandgaon Khandeshwar,Soyabean,Yellow,Oil Seeds,100.0,2024,12,4,4708.165068226293
+Maharashtra,Amarawati,Shetkari Khushi Bazar,Soyabean,Other,Oil Seeds,29.56,2024,12,4,4874.155918600904
+Maharashtra,Amarawati,Shetkari Khushi Bazar,Soyabean,Other,Oil Seeds,54.87,2024,12,4,4862.867822248347
+Maharashtra,Amarawati,Shetkari Khushi Bazar,Soyabean,Other,Oil Seeds,59.53,2024,12,4,4862.867822248347
+Maharashtra,Amarawati,Varud,Soyabean,Yellow,Oil Seeds,31.2,2024,12,4,5111.81368808512
+Maharashtra,Amarawati,Amarawati,Wheat,Other,Cereals,3.0,2024,12,4,2644.121173681988
+Maharashtra,Amarawati,Achalpur,Wheat,Other,Cereals,18.0,2024,12,4,2561.722934605662
+Maharashtra,Amarawati,Amarawati,Wheat,Other,Cereals,3.1,2024,12,4,2648.0136664045403
+Maharashtra,Amarawati,Chandur Bazar,Wheat,Other,Cereals,1.7,2024,12,4,2435.7037253162403
+Maharashtra,Amarawati,Nandgaon Khandeshwar,Wheat,Other,Cereals,0.1,2024,12,4,2353.5466323936807
+Maharashtra,Amarawati,Chandur Bazar,Wheat,Other,Cereals,1.0,2024,12,4,2361.6616356784716
+Maharashtra,Amarawati,Nandgaon Khandeshwar,Wheat,Other,Cereals,0.2,2024,12,4,2353.5466323936807
+Maharashtra,Amarawati,Amarawati,Wheat,Other,Cereals,6.0,2024,12,4,2673.6665456155533
+Maharashtra,Amarawati,Chandur Bazar,Wheat,Other,Cereals,1.8,2024,12,4,2435.7037253162403
+Maharashtra,Amarawati,Morshi,Wheat,Other,Cereals,30.2,2024,12,4,2504.901205599508
+Maharashtra,Amarawati,Nandgaon Khandeshwar,Wheat,Other,Cereals,0.4,2024,12,4,2353.5466323936807

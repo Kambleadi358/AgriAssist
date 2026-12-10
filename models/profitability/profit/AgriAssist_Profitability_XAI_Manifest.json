@@ -1,0 +1,29 @@
+{
+  "module": "AgriAssist-XAI Profitability",
+  "version": "1.0",
+  "status": "FINAL",
+  "language_support": [
+    "English",
+    "Marathi"
+  ],
+  "components": [
+    "Yield SHAP",
+    "Market Price SHAP",
+    "Revenue Formula XAI",
+    "Historical C2 Cost XAI",
+    "Cost Component Explainability",
+    "Profitability Mathematical XAI",
+    "Break-even XAI",
+    "Decision Explanation",
+    "Marathi Explanation"
+  ],
+  "shap_policy": "SHAP is used for underlying ML predictions, not deterministic profitability arithmetic.",
+  "cost_basis": "Historical C2 cultivation cost",
+  "limitations": [
+    "Return After Cultivation Cost is not guaranteed net profit.",
+    "Future cultivation cost is not predicted.",
+    "Historical C2 is used as a cost reference.",
+    "Market prediction depends on historical market context."
+  ],
+  "created_at": "2026-08-17T11:52:56.741092"
+}

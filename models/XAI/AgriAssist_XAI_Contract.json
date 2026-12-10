@@ -1,0 +1,46 @@
+{
+  "module": "AgriAssist-XAI",
+  "version": "1.0",
+  "modules": {
+    "X1": {
+      "name": "Yield Explainability",
+      "method": "SHAP",
+      "status": "VERIFIED"
+    },
+    "X2": {
+      "name": "Market Price Explainability",
+      "method": "SHAP",
+      "status": "VERIFIED"
+    },
+    "X3": {
+      "name": "Revenue Explainability",
+      "method": "Deterministic Formula",
+      "status": "VERIFIED"
+    },
+    "X4": {
+      "name": "Profitability Explainability",
+      "method": "Deterministic Accounting + Underlying ML XAI",
+      "status": "VERIFIED"
+    },
+    "X5": {
+      "name": "Unified XAI Integration",
+      "method": "Unified Contract",
+      "status": "VERIFIED"
+    }
+  },
+  "languages": [
+    "English",
+    "Marathi"
+  ],
+  "X6": {
+    "status": "SEPARATE MODULE",
+    "included": false,
+    "purpose": "What-If Scenario Analysis"
+  },
+  "safety_policy": {
+    "ml_predictions": "SHAP",
+    "revenue": "Deterministic formula",
+    "profitability": "Deterministic accounting",
+    "profitability_shap": false
+  }
+}

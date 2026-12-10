@@ -1,0 +1,8 @@
+Fertilizer_Name,Bag_Size_kg,Price_Rs_Per_Bag,Price_Status,Price_Source,Reference_Year,Price_Rs_Per_Kg
+Urea,45,266.5,Verified current government MRP,Government of India / Department of Fertilizers,2026.0,5.9222222222222225
+DAP,50,1350.0,Verified current government MRP,Government of India / Department of Fertilizers,2026.0,27.0
+10-26-26,50,1814.82,Verified government-reported average retail price,Government of India / Department of Fertilizers,2025.0,36.2964
+14-35-14,50,,Retail price unavailable,No verified retail price found,,
+17-17-17,50,,Retail price unavailable,No verified retail price found,,
+20-20-0,50,,Retail price unavailable,No verified retail price found,,
+28-28-0,50,,Retail price unavailable,No verified retail price found,,

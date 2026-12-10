@@ -1,0 +1,29 @@
+{
+  "module": "AgriAssist-XAI Revenue Engine",
+  "version": "1.0",
+  "status": "FROZEN",
+  "formula": "Predicted Yield \u00d7 Area \u00d7 Predicted Market Price",
+  "yield_model": "yield_prediction_random_forest.pkl",
+  "market_model": "market_price_histgradientboosting.pkl",
+  "yield_unit": "quintal/acre",
+  "area_unit": "acre",
+  "market_price_unit": "Rs./quintal",
+  "revenue_unit": "Rs.",
+  "price_scenarios": {
+    "Low": 0.8,
+    "Expected": 1.0,
+    "High": 1.2
+  },
+  "outputs": [
+    "Predicted Yield",
+    "Predicted Production",
+    "Predicted Market Price",
+    "Expected Gross Revenue",
+    "Low Revenue Scenario",
+    "Expected Revenue Scenario",
+    "High Revenue Scenario"
+  ],
+  "profit_status": "NOT CALCULATED",
+  "cost_status": "NOT INCLUDED",
+  "important_limitation": "Future market prediction requires valid historical market context."
+}

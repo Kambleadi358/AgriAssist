@@ -1,0 +1,149 @@
+{
+  "module": "AgriAssist-XAI Profitability",
+  "version": "1.0",
+  "method": "Integrated ML + Deterministic Accounting Explanation",
+  "input": {
+    "state": "Maharashtra",
+    "district": "Amarawati",
+    "market": "Amarawati",
+    "crop": "Arhar (Tur/Red Gram)(Whole)",
+    "season": "Kharif",
+    "crop_year": 2024,
+    "prediction_date": "2024-12-05",
+    "area_acres": 2.0
+  },
+  "yield": {
+    "predicted_yield_quintal_per_acre": 0.7889029998665485,
+    "explanation_source": "X1 Yield SHAP"
+  },
+  "market_price": {
+    "predicted_price_rs_per_quintal": 9292.790424859852,
+    "explanation_source": "X2 Market Price SHAP"
+  },
+  "revenue": {
+    "production_quintals": 1.577805999733097,
+    "gross_revenue_rs": 14662.220486606151,
+    "production_formula": "Predicted Yield × Area",
+    "revenue_formula": "Production × Market Price",
+    "explanation_source": "X3 Revenue Formula XAI"
+  },
+  "cultivation_cost": {
+    "cost_crop": "Tur (Arhar)",
+    "reference_year": 2021,
+    "cost_basis": "Historical C2 cultivation cost",
+    "c2_rs_per_hectare": 99794.72,
+    "c2_rs_per_acre": 40385.552700269116,
+    "total_cultivation_cost_rs": 80771.10540053823,
+    "operational_cost_rs_per_hectare": 73882.15,
+    "fixed_cost_rs_per_hectare": 25912.57,
+    "components": {
+      "Seed": {
+        "source_column": "opr_cost_seed",
+        "rs_per_hectare": 2601.99,
+        "rs_per_acre": 1052.989619797252,
+        "total_for_area_rs": 2105.979239594504
+      },
+      "Fertilizer": {
+        "source_column": "opr_cost_fertilizer",
+        "rs_per_hectare": 5594.97,
+        "rs_per_acre": 2264.207523117703,
+        "total_for_area_rs": 4528.415046235406
+      },
+      "Manure": {
+        "source_column": "opr_cost_manure",
+        "rs_per_hectare": 763.18,
+        "rs_per_acre": 308.8484652273325,
+        "total_for_area_rs": 617.696930454665
+      },
+      "Insecticides": {
+        "source_column": "opr_cost_insecticides",
+        "rs_per_hectare": 5235.11,
+        "rs_per_acre": 2118.577123085328,
+        "total_for_area_rs": 4237.154246170656
+      },
+      "Irrigation": {
+        "source_column": "opr_cost_irrigation_chrg",
+        "rs_per_hectare": 689.35,
+        "rs_per_acre": 278.97047813682445,
+        "total_for_area_rs": 557.9409562736489
+      },
+      "Miscellaneous": {
+        "source_column": "opr_cost_misc",
+        "rs_per_hectare": 129.09,
+        "rs_per_acre": 52.24095020335485,
+        "total_for_area_rs": 104.4819004067097
+      },
+      "Working Capital Interest": {
+        "source_column": "opr_cost_interest_on_wrk_cap",
+        "rs_per_hectare": 1794.79,
+        "rs_per_acre": 726.3268650978329,
+        "total_for_area_rs": 1452.6537301956657
+      },
+      "Owned Land Rental": {
+        "source_column": "fix_cost_owned_land_rental",
+        "rs_per_hectare": 20166.64,
+        "rs_per_acre": 8161.162258958742,
+        "total_for_area_rs": 16322.324517917485
+      },
+      "Leased Land Rent": {
+        "source_column": "fix_cost_leased_land_rent",
+        "rs_per_hectare": 0.0,
+        "rs_per_acre": 0.0,
+        "total_for_area_rs": 0.0
+      },
+      "Land Revenue / Taxes / Cesses": {
+        "source_column": "fix_cost_land_rev_tax_cess",
+        "rs_per_hectare": 34.9,
+        "rs_per_acre": 14.123550717306408,
+        "total_for_area_rs": 28.247101434612816
+      },
+      "Depreciation": {
+        "source_column": "fix_cost_depr_impl_farm_build",
+        "rs_per_hectare": 753.32,
+        "rs_per_acre": 304.85825863499326,
+        "total_for_area_rs": 609.7165172699865
+      },
+      "Fixed Capital Interest": {
+        "source_column": "fix_cost_interest_fix_cap",
+        "rs_per_hectare": 4957.71,
+        "rs_per_acre": 2006.3171526274257,
+        "total_for_area_rs": 4012.6343052548514
+      }
+    },
+    "explanation_source": "Historical C2 Cost XAI"
+  },
+  "return_after_cultivation_cost": {
+    "value_rs": -66108.88491393208,
+    "formula": "Gross Revenue − Historical C2 Cost",
+    "status": "NEGATIVE",
+    "explanation": "Expected gross revenue is below the historical cultivation-cost reference."
+  },
+  "roi": {
+    "value_percent": -81.84719595714677,
+    "formula": "Return After Cultivation Cost ÷ Historical C2 Cost × 100"
+  },
+  "break_even": {
+    "break_even_revenue_rs": 80771.10540053823,
+    "revenue_gap_rs": 66108.88491393208,
+    "break_even_market_price_rs_per_quintal": 51192.038447186496,
+    "explanation": "Market price required to cover the historical cultivation cost at the predicted production level."
+  },
+  "explainability": {
+    "yield_xai": true,
+    "market_price_xai": true,
+    "revenue_formula_xai": true,
+    "cost_component_xai": true,
+    "profitability_formula_xai": true,
+    "break_even_xai": true,
+    "shap_used_for_profitability": false,
+    "reason": "Profitability is calculated using deterministic accounting formulas and a historical C2 cost reference; SHAP is applied only to the underlying ML predictions."
+  },
+  "limitations": [
+    "Return After Cultivation Cost is not guaranteed net profit.",
+    "Cultivation cost is a historical C2 reference.",
+    "Future cultivation cost is not predicted.",
+    "Market price prediction depends on available historical market context.",
+    "Break-even analysis depends on predicted yield and historical cost.",
+    "Historical cost reference may differ from actual farmer cost."
+  ]
+}

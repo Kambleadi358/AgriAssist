@@ -1,0 +1,20 @@
+{
+    "package": "AgriAssist-XAI Profitability Final",
+    "version": "2.0",
+    "target_crops": [
+        "Arhar (Tur/Red Gram)(Whole)",
+        "Cotton",
+        "Jowar(Sorghum)",
+        "Soyabean",
+        "Wheat"
+    ],
+    "area_acres": 2.0,
+    "crop_year": 2024,
+    "season": "Kharif",
+    "market_model": "Frozen M6 HistGradientBoosting",
+    "market_raw_features": 17,
+    "market_encoded_features": 59,
+    "cost_model": "Historical C2 Reference Engine",
+    "latest_cost_year": 2021,
+    "warning": "Return after cultivation cost is not guaranteed future net profit."
+}

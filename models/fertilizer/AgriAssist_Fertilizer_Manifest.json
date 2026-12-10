@@ -1,0 +1,36 @@
+{
+  "module": "AgriAssist-F",
+  "version": "1.0",
+  "status": "FINAL",
+  "coverage": {
+    "F0": "Source dataset and environment",
+    "F1": "Crop mapping",
+    "F2": "Historical fertilizer reference",
+    "F3": "Area-level fertilizer cost",
+    "F4": "Fertilizer economic sensitivity",
+    "F5": "Crop comparison and ranking",
+    "F6": "Fertilizer XAI and Marathi explanation",
+    "F7": "Unified object and safety audit",
+    "F8": "Final package"
+  },
+  "target_crops": [
+    "Arhar (Tur/Red Gram)(Whole)",
+    "Cotton",
+    "Jowar(Sorghum)",
+    "Soyabean",
+    "Wheat"
+  ],
+  "method": {
+    "reference": "Historical cost dataset",
+    "aggregation": "Historical median fertilizer cost",
+    "sensitivity": "Deterministic",
+    "xai": "Formula + historical reference",
+    "ml": false
+  },
+  "limitations": [
+    "Historical reference only",
+    "Not a future fertilizer price forecast",
+    "Actual farmer expenditure may differ",
+    "No fertilizer-yield causal inference"
+  ]
+}

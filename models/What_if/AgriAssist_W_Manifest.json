@@ -1,0 +1,50 @@
+{
+  "module": "AgriAssist-W",
+  "version": "1.0",
+  "purpose": "What-If Scenario and Decision Engine",
+  "status": "FROZEN",
+  "coverage": {
+    "baseline_analysis": true,
+    "crop_wise_comparison": true,
+    "area_what_if": true,
+    "yield_what_if": true,
+    "market_price_what_if": true,
+    "cultivation_cost_what_if": true,
+    "combined_scenarios": true,
+    "scenario_ranking": true,
+    "sensitivity_analysis": true,
+    "break_even_analysis": true,
+    "english_decision_explanation": true,
+    "marathi_decision_explanation": true,
+    "rainfall_context": true,
+    "water_availability_context": true,
+    "sowing_month_context": true,
+    "quantitative_environmental_effect": false
+  },
+  "frozen_models": {
+    "yield_model": "yield_prediction_random_forest.pkl",
+    "market_model": "AgriAssist_Market_Price_Final.pkl",
+    "retraining": false,
+    "model_modification": false
+  },
+  "data_policy": {
+    "historical_market_data_only": true,
+    "historical_c2_cost_only": true,
+    "future_market_targets_used": false,
+    "future_cost_records_used": false,
+    "fabricated_environment_effects": false
+  },
+  "modules": {
+    "W11": "Profitability Interpretation",
+    "W12": "Sensitivity Interpretation",
+    "W13": "Final Analytical Conclusion"
+  },
+  "environment_effect_policy": {
+    "rainfall": "CONTEXT_ONLY",
+    "water_availability": "CONTEXT_ONLY",
+    "sowing_month": "CONTEXT_ONLY",
+    "reason": "No validated quantitative environmental model available"
+  },
+  "final_status": "COMPLETE",
+  "created_at": "2026-08-21T15:14:10.350306"
+}

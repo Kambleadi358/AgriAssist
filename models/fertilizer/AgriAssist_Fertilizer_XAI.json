@@ -1,0 +1,56 @@
+{
+  "module": "AgriAssist-F",
+  "version": "1.0",
+  "purpose": "Historical Fertilizer Cost Estimation and Deterministic Sensitivity Analysis",
+  "scenario": {
+    "crop": "Arhar (Tur/Red Gram)(Whole)",
+    "area_acres": 2.0,
+    "state": "Maharashtra"
+  },
+  "reference": {
+    "source_crop": "Tur (Arhar)",
+    "reference_year": 2021,
+    "reference_state": "Maharashtra",
+    "cost_basis": "Historical median opr_cost_fertilizer",
+    "records_used": 1
+  },
+  "fertilizer_cost": {
+    "rs_per_hectare": 5594.97,
+    "rs_per_acre": 2264.204028,
+    "total_rs": 4528.408055
+  },
+  "cost_impact": {
+    "historical_c2_rs": 80770.98070979539,
+    "fertilizer_share_percent": 5.61,
+    "other_cost_rs": 76242.57,
+    "other_cost_share_percent": 94.39
+  },
+  "sensitivity": {
+    "adjustments_percent": [
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30
+    ],
+    "method": "Deterministic mathematical sensitivity",
+    "forecasting": false
+  },
+  "xai": {
+    "historical_reference_xai": true,
+    "area_scaling_xai": true,
+    "cost_share_xai": true,
+    "sensitivity_xai": true,
+    "marathi_xai": true,
+    "ml_attribution": false
+  },
+  "limitations": [
+    "Historical fertilizer cost is a reference value.",
+    "This is not a future fertilizer price forecast.",
+    "Actual fertilizer expenditure may differ.",
+    "Sensitivity analysis is deterministic.",
+    "No causal fertilizer-yield relationship is inferred."
+  ]
+}

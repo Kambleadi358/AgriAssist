@@ -1,0 +1,18 @@
+{
+  "module": "AgriAssist-F",
+  "status": "PASSED",
+  "checks": {
+    "all_target_crops_mapped": true,
+    "all_fertilizer_references_available": true,
+    "historical_reference_preserved": true,
+    "maharashtra_reference_preserved": true,
+    "area_scaling_verified": true,
+    "fertilizer_sensitivity_verified": true,
+    "crop_ranking_verified": true,
+    "xai_verified": true,
+    "marathi_xai_verified": true,
+    "no_model_retraining": true,
+    "no_future_price_forecast": true,
+    "no_fake_shap": true
+  }
+}

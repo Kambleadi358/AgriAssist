@@ -1,0 +1,31 @@
+{
+    "module": "AgriAssist-XAI Profitability",
+    "version": "2.0",
+    "method": "Frozen Yield + Frozen Market Price + Historical C2 Cost",
+    "yield_model": "RandomForestRegressor",
+    "market_model": "HistGradientBoostingRegressor",
+    "market_raw_features": 17,
+    "market_encoded_features": 59,
+    "cost_method": "Historical C2 cultivation cost reference",
+    "cost_conversion": "Rupees/Hectare to Rupees/Acre",
+    "formulas": {
+        "production": "Yield \u00d7 Area",
+        "gross_revenue": "Production \u00d7 Market Price",
+        "return_after_cost": "Gross Revenue \u2212 Historical C2 Cost",
+        "roi": "Return After Cost / Cost \u00d7 100"
+    },
+    "target_crops": [
+        "Arhar (Tur/Red Gram)(Whole)",
+        "Cotton",
+        "Jowar(Sorghum)",
+        "Soyabean",
+        "Wheat"
+    ],
+    "price_scenarios": {
+        "Low": 0.8,
+        "Expected": 1.0,
+        "High": 1.2
+    },
+    "cost_latest_available_year": 2021,
+    "limitation": "Historical cost reference; not guaranteed future cost."
+}

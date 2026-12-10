@@ -1,0 +1,739 @@
+state_name,district_name,Soil_Quality_Index,Villages_Analyzed,Quality_Class
+Andaman And Nicobar Islands,Nicobars,75.46,41,Good
+Andaman And Nicobar Islands,North And Middle Andaman,76.16,108,Good
+Andaman And Nicobar Islands,South Andamans,75.25,75,Good
+Andhra Pradesh,Alluri Sitharama Raju,83.0,1472,Excellent
+Andhra Pradesh,Anakapalli,86.94,588,Excellent
+Andhra Pradesh,Ananthapuramu,83.82,471,Excellent
+Andhra Pradesh,Annamayya,78.58,425,Good
+Andhra Pradesh,Bapatla,76.67,269,Good
+Andhra Pradesh,Chittoor,84.5,735,Excellent
+Andhra Pradesh,Dr. B.R. Ambedkar Konaseema,85.19,309,Excellent
+Andhra Pradesh,East Godavari,76.12,268,Good
+Andhra Pradesh,Eluru,82.76,514,Excellent
+Andhra Pradesh,Guntur,83.39,202,Excellent
+Andhra Pradesh,Kakinada,83.99,382,Excellent
+Andhra Pradesh,Krishna,82.9,438,Excellent
+Andhra Pradesh,Kurnool,86.48,428,Excellent
+Andhra Pradesh,Nandyal,86.65,429,Excellent
+Andhra Pradesh,Ntr,82.42,303,Excellent
+Andhra Pradesh,Palnadu,85.15,343,Excellent
+Andhra Pradesh,Parvathipuram Manyam,85.7,710,Excellent
+Andhra Pradesh,Prakasam,83.2,730,Excellent
+Andhra Pradesh,Sri Potti Sriramulu Nellore,77.03,645,Good
+Andhra Pradesh,Sri Sathya Sai,83.07,422,Excellent
+Andhra Pradesh,Srikakulam,88.88,1271,Excellent
+Andhra Pradesh,Tirupati,84.12,842,Excellent
+Andhra Pradesh,Visakhapatnam,82.33,86,Excellent
+Andhra Pradesh,Vizianagaram,86.98,837,Excellent
+Andhra Pradesh,West Godavari,83.61,304,Excellent
+Andhra Pradesh,Y.S.R. Kadapa,73.83,598,Good
+Arunachal Pradesh,Anjaw,79.17,164,Good
+Arunachal Pradesh,Changlang,86.76,184,Excellent
+Arunachal Pradesh,Dibang Valley,78.01,56,Good
+Arunachal Pradesh,East Kameng,88.94,229,Excellent
+Arunachal Pradesh,East Siang,84.84,72,Excellent
+Arunachal Pradesh,Kamle,91.68,92,Excellent
+Arunachal Pradesh,Kra Daadi,98.68,186,Excellent
+Arunachal Pradesh,Kurung Kumey,98.61,183,Excellent
+Arunachal Pradesh,Leparada,98.84,64,Excellent
+Arunachal Pradesh,Lohit,80.27,72,Excellent
+Arunachal Pradesh,Longding,81.7,64,Excellent
+Arunachal Pradesh,Lower Dibang Valley,76.82,162,Good
+Arunachal Pradesh,Lower Siang,84.84,78,Excellent
+Arunachal Pradesh,Lower Subansiri,91.03,145,Excellent
+Arunachal Pradesh,Namsai,81.46,131,Excellent
+Arunachal Pradesh,Pakke Kessang,88.25,65,Excellent
+Arunachal Pradesh,Papum Pare,98.81,280,Excellent
+Arunachal Pradesh,Shi Yomi,88.79,69,Excellent
+Arunachal Pradesh,Siang,85.66,78,Excellent
+Arunachal Pradesh,Tawang,86.18,86,Excellent
+Arunachal Pradesh,Tirap,81.62,84,Excellent
+Arunachal Pradesh,Upper Siang,88.02,71,Excellent
+Arunachal Pradesh,Upper Subansiri,98.77,364,Excellent
+Arunachal Pradesh,West Kameng,76.71,127,Good
+Arunachal Pradesh,West Siang,98.27,112,Excellent
+Assam,Bajali,83.64,39,Excellent
+Assam,Baksa,84.32,32,Excellent
+Assam,Barpeta,87.72,252,Excellent
+Assam,Biswanath,82.56,236,Excellent
+Assam,Bongaigaon,83.17,448,Excellent
+Assam,Cachar,84.79,258,Excellent
+Assam,Charaideo,81.51,29,Excellent
+Assam,Chirang,82.95,202,Excellent
+Assam,Darrang,83.57,167,Excellent
+Assam,Dhemaji,82.8,361,Excellent
+Assam,Dhubri,86.27,635,Excellent
+Assam,Dibrugarh,85.43,155,Excellent
+Assam,Dima Hasao,87.02,300,Excellent
+Assam,Goalpara,84.22,484,Excellent
+Assam,Golaghat,87.46,422,Excellent
+Assam,Hailakandi,86.74,194,Excellent
+Assam,Hojai,85.47,211,Excellent
+Assam,Jorhat,85.72,360,Excellent
+Assam,Kamrup,86.19,315,Excellent
+Assam,Kamrup Metro,85.26,82,Excellent
+Assam,Karbi Anglong,87.43,301,Excellent
+Assam,Kokrajhar,81.26,757,Excellent
+Assam,Lakhimpur,85.32,254,Excellent
+Assam,Marigaon,85.65,249,Excellent
+Assam,Nagaon,85.21,419,Excellent
+Assam,Nalbari,85.42,121,Excellent
+Assam,Sivasagar,84.33,192,Excellent
+Assam,Sonitpur,84.34,403,Excellent
+Assam,South Salmara Mancachar,83.11,68,Excellent
+Assam,Sribhumi,87.89,218,Excellent
+Assam,Tamulpur,85.48,9,Excellent
+Assam,Tinsukia,82.81,262,Excellent
+Assam,Udalguri,85.41,360,Excellent
+Assam,West Karbi Anglong,84.6,184,Excellent
+Bihar,Araria,88.97,693,Excellent
+Bihar,Arwal,82.96,302,Excellent
+Bihar,Aurangabad,89.12,1695,Excellent
+Bihar,Banka,88.19,1533,Excellent
+Bihar,Begusarai,89.45,775,Excellent
+Bihar,Bhagalpur,87.83,1091,Excellent
+Bihar,Bhojpur,89.58,1103,Excellent
+Bihar,Buxar,80.77,1026,Excellent
+Bihar,Darbhanga,91.9,771,Excellent
+Bihar,Gaya,94.42,2732,Excellent
+Bihar,Gopalganj,88.67,1180,Excellent
+Bihar,Jamui,88.89,1368,Excellent
+Bihar,Jehanabad,89.97,541,Excellent
+Bihar,Kaimur (Bhabua),77.21,1434,Good
+Bihar,Katihar,92.94,1026,Excellent
+Bihar,Khagaria,90.76,255,Excellent
+Bihar,Kishanganj,80.97,669,Excellent
+Bihar,Lakhisarai,85.37,423,Excellent
+Bihar,Madhepura,90.04,400,Excellent
+Bihar,Madhubani,75.72,1038,Good
+Bihar,Munger,89.7,642,Excellent
+Bihar,Muzaffarpur,83.89,1471,Excellent
+Bihar,Nalanda,90.44,976,Excellent
+Bihar,Nawada,85.47,1018,Excellent
+Bihar,Pashchim Champaran,86.06,1263,Excellent
+Bihar,Patna,89.54,899,Excellent
+Bihar,Purbi Champaran,83.92,1034,Excellent
+Bihar,Purnia,86.48,1127,Excellent
+Bihar,Rohtas,92.75,1900,Excellent
+Bihar,Saharsa,85.65,412,Excellent
+Bihar,Samastipur,88.18,1045,Excellent
+Bihar,Saran,91.39,1469,Excellent
+Bihar,Sheikhpura,91.41,275,Excellent
+Bihar,Sheohar,88.27,158,Excellent
+Bihar,Sitamarhi,88.75,704,Excellent
+Bihar,Siwan,81.09,1292,Excellent
+Bihar,Supaul,87.71,489,Excellent
+Bihar,Vaishali,89.33,1247,Excellent
+Chhattisgarh,Balod,86.41,79,Excellent
+Chhattisgarh,Balodabazar-Bhatapara,81.58,83,Excellent
+Chhattisgarh,Balrampur-Ramanujganj,84.74,90,Excellent
+Chhattisgarh,Bastar,80.14,140,Excellent
+Chhattisgarh,Bemetara,78.56,88,Good
+Chhattisgarh,Bijapur,84.83,103,Excellent
+Chhattisgarh,Bilaspur,87.6,44,Excellent
+Chhattisgarh,Dakshin Bastar Dantewada,82.75,75,Excellent
+Chhattisgarh,Dhamtari,83.63,106,Excellent
+Chhattisgarh,Durg,92.92,54,Excellent
+Chhattisgarh,Gariyaband,86.86,83,Excellent
+Chhattisgarh,Gaurela-Pendra-Marwahi,85.7,33,Excellent
+Chhattisgarh,Janjgir-Champa,88.37,62,Excellent
+Chhattisgarh,Jashpur,75.38,93,Good
+Chhattisgarh,Kabeerdham,88.1,78,Excellent
+Chhattisgarh,Khairagarh-Chhuikhadan-Gandai,79.51,49,Good
+Chhattisgarh,Kondagaon,78.16,87,Good
+Chhattisgarh,Korba,78.74,150,Good
+Chhattisgarh,Korea,86.22,31,Excellent
+Chhattisgarh,Mahasamund,89.5,157,Excellent
+Chhattisgarh,Manendragarh-Chirmiri-Bharatpur(M C B),86.4,44,Excellent
+Chhattisgarh,Mohla-Manpur-Ambagarh Chouki,84.35,70,Excellent
+Chhattisgarh,Mungeli,88.69,55,Excellent
+Chhattisgarh,Narayanpur,72.21,50,Good
+Chhattisgarh,Raigarh,87.77,344,Excellent
+Chhattisgarh,Raipur,91.6,68,Excellent
+Chhattisgarh,Rajnandgaon,77.93,41,Good
+Chhattisgarh,Sakti,79.24,60,Good
+Chhattisgarh,Sarangarh-Bilaigarh,82.62,91,Excellent
+Chhattisgarh,Sukma,81.23,50,Excellent
+Chhattisgarh,Surajpur,87.92,73,Excellent
+Chhattisgarh,Surguja,89.36,99,Excellent
+Chhattisgarh,Uttar Bastar Kanker,86.56,189,Excellent
+Goa,North Goa,79.64,137,Good
+Goa,South Goa,81.98,132,Excellent
+Gujarat,Ahmedabad,77.26,480,Good
+Gujarat,Amreli,79.58,624,Good
+Gujarat,Anand,86.79,360,Excellent
+Gujarat,Arvalli,87.06,668,Excellent
+Gujarat,Banas Kantha,81.67,1237,Excellent
+Gujarat,Bharuch,78.4,649,Good
+Gujarat,Bhavnagar,83.6,698,Excellent
+Gujarat,Botad,83.27,190,Excellent
+Gujarat,Chhotaudepur,79.93,878,Good
+Gujarat,Dahod,75.88,696,Good
+Gujarat,Dangs,85.31,310,Excellent
+Gujarat,Devbhumi Dwarka,81.2,242,Excellent
+Gujarat,Gandhinagar,83.16,288,Excellent
+Gujarat,Gir Somnath,81.14,348,Excellent
+Gujarat,Jamnagar,85.38,418,Excellent
+Gujarat,Junagadh,78.79,517,Good
+Gujarat,Kachchh,80.2,885,Excellent
+Gujarat,Kheda,84.69,522,Excellent
+Gujarat,Mahesana,77.45,615,Good
+Gujarat,Mahisagar,83.53,696,Excellent
+Gujarat,Morbi,85.19,345,Excellent
+Gujarat,Narmada,78.35,511,Good
+Gujarat,Navsari,88.11,378,Excellent
+Gujarat,Panch Mahals,82.24,601,Excellent
+Gujarat,Patan,82.36,522,Excellent
+Gujarat,Porbandar,82.2,153,Excellent
+Gujarat,Rajkot,82.08,600,Excellent
+Gujarat,Sabar Kantha,82.85,710,Excellent
+Gujarat,Surat,84.56,687,Excellent
+Gujarat,Surendranagar,83.55,577,Excellent
+Gujarat,Tapi,81.91,468,Excellent
+Gujarat,Vadodara,82.71,668,Excellent
+Gujarat,Valsad,87.45,468,Excellent
+Haryana,Ambala,73.05,164,Good
+Haryana,Bhiwani,73.09,149,Good
+Haryana,Charkhi Dadri,74.51,59,Good
+Haryana,Faridabad,66.06,28,Good
+Haryana,Fatehabad,79.27,99,Good
+Haryana,Gurugram,64.25,46,Good
+Haryana,Hisar,71.57,114,Good
+Haryana,Jhajjar,70.35,101,Good
+Haryana,Jind,79.7,90,Good
+Haryana,Kaithal,72.56,104,Good
+Haryana,Karnal,75.46,121,Good
+Haryana,Kurukshetra,79.42,143,Good
+Haryana,Mahendragarh,69.29,107,Good
+Haryana,Nuh,68.69,222,Good
+Haryana,Palwal,73.79,121,Good
+Haryana,Panchkula,78.14,80,Good
+Haryana,Panipat,81.48,61,Excellent
+Haryana,Rewari,73.97,116,Good
+Haryana,Rohtak,74.18,52,Good
+Haryana,Sirsa,67.95,160,Good
+Haryana,Sonipat,70.58,92,Good
+Haryana,Yamunanagar,68.41,162,Good
+Himachal Pradesh,Bilaspur,81.3,283,Excellent
+Himachal Pradesh,Chamba,44.97,268,Moderate
+Himachal Pradesh,Hamirpur,88.78,296,Excellent
+Himachal Pradesh,Kangra,94.55,753,Excellent
+Himachal Pradesh,Kinnaur,74.73,89,Good
+Himachal Pradesh,Kullu,87.4,151,Excellent
+Himachal Pradesh,Lahaul And Spiti,84.62,128,Excellent
+Himachal Pradesh,Mandi,72.42,606,Good
+Himachal Pradesh,Shimla,70.83,679,Good
+Himachal Pradesh,Sirmaur,45.78,345,Moderate
+Himachal Pradesh,Solan,65.43,452,Good
+Himachal Pradesh,Una,44.64,324,Moderate
+Jammu And Kashmir,Anantnag,78.29,298,Good
+Jammu And Kashmir,Bandipora,75.43,70,Good
+Jammu And Kashmir,Baramulla,79.93,276,Good
+Jammu And Kashmir,Budgam,80.13,256,Excellent
+Jammu And Kashmir,Doda,83.93,125,Excellent
+Jammu And Kashmir,Ganderbal,84.57,91,Excellent
+Jammu And Kashmir,Jammu,93.31,462,Excellent
+Jammu And Kashmir,Kathua,93.17,151,Excellent
+Jammu And Kashmir,Kishtwar,82.2,55,Excellent
+Jammu And Kashmir,Kulgam,76.83,174,Good
+Jammu And Kashmir,Kupwara,80.09,104,Excellent
+Jammu And Kashmir,Poonch,84.96,30,Excellent
+Jammu And Kashmir,Pulwama,59.75,128,Moderate
+Jammu And Kashmir,Rajouri,88.14,222,Excellent
+Jammu And Kashmir,Ramban,89.14,64,Excellent
+Jammu And Kashmir,Reasi,70.39,117,Good
+Jammu And Kashmir,Samba,85.61,216,Excellent
+Jammu And Kashmir,Shopian,69.17,76,Good
+Jammu And Kashmir,Srinagar,84.63,53,Excellent
+Jammu And Kashmir,Udhampur,78.43,112,Good
+Jharkhand,Bokaro,81.89,244,Excellent
+Jharkhand,Chatra,86.78,447,Excellent
+Jharkhand,Deoghar,93.08,1022,Excellent
+Jharkhand,Dhanbad,85.88,420,Excellent
+Jharkhand,Dumka,81.75,1176,Excellent
+Jharkhand,East Singhbum,89.7,868,Excellent
+Jharkhand,Garhwa,87.52,394,Excellent
+Jharkhand,Giridih,88.57,992,Excellent
+Jharkhand,Godda,88.83,381,Excellent
+Jharkhand,Gumla,90.68,639,Excellent
+Jharkhand,Hazaribagh,85.21,444,Excellent
+Jharkhand,Jamtara,76.86,336,Good
+Jharkhand,Khunti,93.23,224,Excellent
+Jharkhand,Koderma,93.14,147,Excellent
+Jharkhand,Latehar,71.22,440,Good
+Jharkhand,Lohardaga,89.89,284,Excellent
+Jharkhand,Pakur,91.6,312,Excellent
+Jharkhand,Palamu,80.06,627,Excellent
+Jharkhand,Ramgarh,79.88,82,Good
+Jharkhand,Ranchi,87.48,433,Excellent
+Jharkhand,Sahebganj,95.7,547,Excellent
+Jharkhand,Saraikela Kharsawan,78.2,624,Good
+Jharkhand,Simdega,88.57,357,Excellent
+Jharkhand,West Singhbhum,92.07,589,Excellent
+Karnataka,Bagalkote,77.36,478,Good
+Karnataka,Ballari,81.84,173,Excellent
+Karnataka,Belagavi,70.01,488,Good
+Karnataka,Bengaluru Rural,69.85,283,Good
+Karnataka,Bengaluru South,80.86,326,Excellent
+Karnataka,Bengaluru Urban,71.64,156,Good
+Karnataka,Bidar,83.46,295,Excellent
+Karnataka,Chamarajanagar,82.09,223,Excellent
+Karnataka,Chikkaballapura,84.74,394,Excellent
+Karnataka,Chikkamagaluru,77.94,448,Good
+Karnataka,Chitradurga,82.0,432,Excellent
+Karnataka,Dakshina Kannada,77.08,142,Good
+Karnataka,Davanagere,88.33,366,Excellent
+Karnataka,Dharwad,86.42,191,Excellent
+Karnataka,Gadag,92.83,154,Excellent
+Karnataka,Hassan,80.61,409,Excellent
+Karnataka,Haveri,80.33,423,Excellent
+Karnataka,Kalaburagi,78.29,282,Good
+Karnataka,Kodagu,93.06,91,Excellent
+Karnataka,Kolar,83.51,725,Excellent
+Karnataka,Koppal,79.25,345,Good
+Karnataka,Mandya,81.84,412,Excellent
+Karnataka,Mysuru,82.78,292,Excellent
+Karnataka,Raichur,69.48,488,Good
+Karnataka,Shivamogga,83.73,364,Excellent
+Karnataka,Tumakuru,76.34,439,Good
+Karnataka,Udupi,75.86,154,Good
+Karnataka,Uttara Kannada,79.57,336,Good
+Karnataka,Vijayanagara,79.21,184,Good
+Karnataka,Vijayapura,68.74,401,Good
+Karnataka,Yadgir,84.77,233,Excellent
+Kerala,Alappuzha,78.66,87,Good
+Kerala,Ernakulam,82.5,114,Excellent
+Kerala,Idukki,78.37,66,Good
+Kerala,Kannur,77.81,124,Good
+Kerala,Kasaragod,76.28,114,Good
+Kerala,Kollam,77.91,105,Good
+Kerala,Kottayam,80.55,97,Excellent
+Kerala,Kozhikode,80.43,104,Excellent
+Kerala,Malappuram,80.81,59,Excellent
+Kerala,Palakkad,82.08,153,Excellent
+Kerala,Pathanamthitta,80.78,65,Excellent
+Kerala,Thiruvananthapuram,82.74,52,Excellent
+Kerala,Thrissur,80.81,230,Excellent
+Kerala,Wayanad,77.72,48,Good
+Ladakh,Kargil,59.18,27,Moderate
+Ladakh,Leh Ladakh,49.05,4,Moderate
+Madhya Pradesh,Agar-Malwa,79.4,443,Good
+Madhya Pradesh,Alirajpur,83.24,468,Excellent
+Madhya Pradesh,Anuppur,88.09,331,Excellent
+Madhya Pradesh,Ashoknagar,89.35,505,Excellent
+Madhya Pradesh,Balaghat,91.65,953,Excellent
+Madhya Pradesh,Barwani,87.67,572,Excellent
+Madhya Pradesh,Betul,86.85,1037,Excellent
+Madhya Pradesh,Bhind,86.74,510,Excellent
+Madhya Pradesh,Bhopal,87.23,358,Excellent
+Madhya Pradesh,Burhanpur,79.49,196,Good
+Madhya Pradesh,Chhatarpur,76.39,787,Good
+Madhya Pradesh,Chhindwara,86.74,1122,Excellent
+Madhya Pradesh,Damoh,89.97,809,Excellent
+Madhya Pradesh,Datia,86.3,296,Excellent
+Madhya Pradesh,Dewas,85.58,948,Excellent
+Madhya Pradesh,Dhar,83.7,966,Excellent
+Madhya Pradesh,Dindori,92.26,595,Excellent
+Madhya Pradesh,Guna,89.57,871,Excellent
+Madhya Pradesh,Gwalior,88.23,372,Excellent
+Madhya Pradesh,Harda,89.33,293,Excellent
+Madhya Pradesh,Indore,85.75,420,Excellent
+Madhya Pradesh,Jabalpur,92.43,843,Excellent
+Madhya Pradesh,Jhabua,83.78,536,Excellent
+Madhya Pradesh,Katni,80.71,487,Excellent
+Madhya Pradesh,Khandwa (East Nimar),87.48,664,Excellent
+Madhya Pradesh,Khargone (West Nimar),82.48,1160,Excellent
+Madhya Pradesh,Maihar,81.16,372,Excellent
+Madhya Pradesh,Mandla,80.59,849,Excellent
+Madhya Pradesh,Mandsaur,80.54,791,Excellent
+Madhya Pradesh,Mauganj,83.03,453,Excellent
+Madhya Pradesh,Morena,78.2,631,Good
+Madhya Pradesh,Narmadapuram,82.16,722,Excellent
+Madhya Pradesh,Narsimhapur,84.43,768,Excellent
+Madhya Pradesh,Neemuch,84.01,550,Excellent
+Madhya Pradesh,Niwari,78.75,135,Good
+Madhya Pradesh,Pandhurna,86.82,199,Excellent
+Madhya Pradesh,Panna,90.32,568,Excellent
+Madhya Pradesh,Raisen,86.2,1290,Excellent
+Madhya Pradesh,Rajgarh,83.17,1011,Excellent
+Madhya Pradesh,Ratlam,89.41,822,Excellent
+Madhya Pradesh,Rewa,88.08,1007,Excellent
+Madhya Pradesh,Sagar,85.79,1392,Excellent
+Madhya Pradesh,Satna,83.91,849,Excellent
+Madhya Pradesh,Sehore,88.76,888,Excellent
+Madhya Pradesh,Seoni,88.87,1126,Excellent
+Madhya Pradesh,Shahdol,82.88,538,Excellent
+Madhya Pradesh,Shajapur,79.38,472,Good
+Madhya Pradesh,Sheopur,83.82,460,Excellent
+Madhya Pradesh,Shivpuri,82.72,1046,Excellent
+Madhya Pradesh,Sidhi,81.84,732,Excellent
+Madhya Pradesh,Singrauli,93.29,309,Excellent
+Madhya Pradesh,Tikamgarh,76.73,347,Good
+Madhya Pradesh,Ujjain,84.88,975,Excellent
+Madhya Pradesh,Umaria,87.18,307,Excellent
+Madhya Pradesh,Vidisha,91.1,1257,Excellent
+Maharashtra,Ahilyanagar,77.89,646,Good
+Maharashtra,Akola,73.73,375,Good
+Maharashtra,Amravati,68.6,536,Good
+Maharashtra,Beed,80.07,396,Excellent
+Maharashtra,Bhandara,82.33,400,Excellent
+Maharashtra,Buldhana,76.49,743,Good
+Maharashtra,Chandrapur,78.77,629,Good
+Maharashtra,Chhatrapati Sambhajinagar,76.42,477,Good
+Maharashtra,Dharashiv,71.95,318,Good
+Maharashtra,Dhule,85.04,447,Excellent
+Maharashtra,Gadchiroli,71.91,577,Good
+Maharashtra,Gondia,80.11,292,Excellent
+Maharashtra,Hingoli,81.57,388,Excellent
+Maharashtra,Jalgaon,80.75,570,Excellent
+Maharashtra,Jalna,74.17,421,Good
+Maharashtra,Kolhapur,84.75,681,Excellent
+Maharashtra,Latur,72.46,443,Good
+Maharashtra,Nagpur,75.98,667,Good
+Maharashtra,Nanded,83.67,601,Excellent
+Maharashtra,Nandurbar,84.94,354,Excellent
+Maharashtra,Nashik,82.84,930,Excellent
+Maharashtra,Palghar,83.71,108,Excellent
+Maharashtra,Parbhani,74.92,441,Good
+Maharashtra,Pune,74.81,740,Good
+Maharashtra,Raigad,83.4,723,Excellent
+Maharashtra,Ratnagiri,86.2,234,Excellent
+Maharashtra,Sangli,81.15,415,Excellent
+Maharashtra,Satara,74.3,713,Good
+Maharashtra,Sindhudurg,81.35,212,Excellent
+Maharashtra,Solapur,70.29,500,Good
+Maharashtra,Thane,84.15,318,Excellent
+Maharashtra,Wardha,74.55,420,Good
+Maharashtra,Washim,78.28,418,Good
+Maharashtra,Yavatmal,73.41,184,Good
+Manipur,Churachandpur,67.79,25,Good
+Meghalaya,East Garo Hills,81.87,81,Excellent
+Meghalaya,East Jaintia Hills,81.12,77,Excellent
+Meghalaya,East Khasi Hills,75.59,277,Good
+Meghalaya,Eastern West Khasi Hills,75.88,65,Good
+Meghalaya,North Garo Hills,78.23,83,Good
+Meghalaya,Ri Bhoi,76.9,158,Good
+Meghalaya,South Garo Hills,80.57,86,Excellent
+Meghalaya,South West Garo Hills,77.16,103,Good
+Meghalaya,South West Khasi Hills,74.9,92,Good
+Meghalaya,West Garo Hills,79.9,180,Good
+Meghalaya,West Jaintia Hills,78.59,102,Good
+Meghalaya,West Khasi Hills,77.14,115,Good
+Mizoram,Aizawl,30.0,47,Poor
+Mizoram,Champhai,31.62,29,Poor
+Mizoram,Hnahthial,30.04,18,Poor
+Mizoram,Khawzawl,30.02,35,Poor
+Mizoram,Kolasib,74.0,51,Good
+Mizoram,Lawngtlai,29.62,62,Poor
+Mizoram,Lunglei,28.13,43,Poor
+Mizoram,Mamit,45.34,45,Moderate
+Mizoram,Saitual,32.16,27,Poor
+Mizoram,Serchhip,28.53,41,Poor
+Mizoram,Siaha,28.92,46,Poor
+Nagaland,Chumoukedima,83.43,19,Excellent
+Nagaland,Dimapur,78.08,1,Good
+Nagaland,Kiphire,87.05,32,Excellent
+Nagaland,Kohima,83.13,28,Excellent
+Nagaland,Longleng,89.76,21,Excellent
+Nagaland,Meluri,91.35,11,Excellent
+Nagaland,Mokokchung,82.78,55,Excellent
+Nagaland,Mon,83.38,49,Excellent
+Nagaland,Niuland,84.04,22,Excellent
+Nagaland,Noklak,84.48,16,Excellent
+Nagaland,Peren,77.24,27,Good
+Nagaland,Phek,77.12,32,Good
+Nagaland,Shamator,85.52,9,Excellent
+Nagaland,Tseminyu,75.52,12,Good
+Nagaland,Tuensang,79.38,25,Good
+Nagaland,Wokha,79.94,45,Good
+Nagaland,Zunheboto,84.44,55,Excellent
+Odisha,Angul,85.21,651,Excellent
+Odisha,Balangir,87.2,1128,Excellent
+Odisha,Baleshwar,74.32,1053,Good
+Odisha,Bargarh,78.85,886,Good
+Odisha,Bhadrak,81.96,837,Excellent
+Odisha,Boudh,86.42,695,Excellent
+Odisha,Cuttack,80.99,722,Excellent
+Odisha,Deogarh,83.42,320,Excellent
+Odisha,Dhenkanal,77.85,591,Good
+Odisha,Gajapati,91.02,529,Excellent
+Odisha,Ganjam,84.32,1539,Excellent
+Odisha,Jagatsinghapur,78.46,672,Good
+Odisha,Jajpur,75.57,802,Good
+Odisha,Jharsuguda,75.37,242,Good
+Odisha,Kalahandi,81.55,1108,Excellent
+Odisha,Kandhamal,82.05,586,Excellent
+Odisha,Kendrapara,72.45,620,Good
+Odisha,Kendujhar,77.98,1053,Good
+Odisha,Khordha,76.17,720,Good
+Odisha,Koraput,82.24,956,Excellent
+Odisha,Malkangiri,83.45,502,Excellent
+Odisha,Mayurbhanj,62.04,2088,Good
+Odisha,Nabarangpur,77.96,525,Good
+Odisha,Nayagarh,81.77,713,Excellent
+Odisha,Nuapada,93.46,484,Excellent
+Odisha,Puri,80.4,1070,Excellent
+Odisha,Rayagada,85.87,901,Excellent
+Odisha,Sambalpur,79.88,787,Good
+Odisha,Sonepur,81.44,447,Excellent
+Odisha,Sundargarh,85.22,957,Excellent
+Puducherry,Karaikal,71.43,27,Good
+Puducherry,Puducherry,64.77,61,Good
+Punjab,Amritsar,29.25,187,Poor
+Punjab,Barnala,71.62,10,Good
+Punjab,Bathinda,70.21,80,Good
+Punjab,Faridkot,68.42,31,Good
+Punjab,Fatehgarh Sahib,55.27,104,Moderate
+Punjab,Fazilka,68.98,54,Good
+Punjab,Ferozepur,72.83,145,Good
+Punjab,Gurdaspur,40.32,33,Moderate
+Punjab,Hoshiarpur,22.58,13,Poor
+Punjab,Jalandhar,31.94,67,Poor
+Punjab,Kapurthala,64.46,42,Good
+Punjab,Ludhiana,74.55,53,Good
+Punjab,Malerkotla,73.64,40,Good
+Punjab,Mansa,66.95,29,Good
+Punjab,Moga,74.46,75,Good
+Punjab,Pathankot,73.52,13,Good
+Punjab,Patiala,65.08,76,Good
+Punjab,Rupnagar,26.36,92,Poor
+Punjab,S.A.S Nagar,42.24,23,Moderate
+Punjab,Sangrur,75.27,117,Good
+Punjab,Shahid Bhagat Singh Nagar,72.82,38,Good
+Punjab,Sri Muktsar Sahib,64.23,32,Good
+Punjab,Tarn Taran,74.63,99,Good
+Rajasthan,Ajmer,64.38,562,Good
+Rajasthan,Alwar,67.26,722,Good
+Rajasthan,Balotra,53.98,161,Moderate
+Rajasthan,Banswara,76.06,940,Good
+Rajasthan,Baran,65.44,645,Good
+Rajasthan,Barmer,56.65,694,Moderate
+Rajasthan,Beawar,67.64,385,Good
+Rajasthan,Bharatpur,73.46,489,Good
+Rajasthan,Bhilwara,73.3,1001,Good
+Rajasthan,Bikaner,57.41,483,Moderate
+Rajasthan,Bundi,67.39,530,Good
+Rajasthan,Chittorgarh,70.2,975,Good
+Rajasthan,Churu,56.93,643,Moderate
+Rajasthan,Dausa,70.02,873,Good
+Rajasthan,Deeg,74.17,284,Good
+Rajasthan,Dholpur,77.52,529,Good
+Rajasthan,Didwana-Kuchaman,64.46,451,Good
+Rajasthan,Dungarpur,76.3,786,Good
+Rajasthan,Ganganagar,70.02,1571,Good
+Rajasthan,Hanumangarh,70.57,1243,Good
+Rajasthan,Jaipur,70.67,1328,Good
+Rajasthan,Jaisalmer,54.06,428,Moderate
+Rajasthan,Jalore,58.27,460,Moderate
+Rajasthan,Jhalawar,67.28,847,Good
+Rajasthan,Jhunjhunu,68.43,650,Good
+Rajasthan,Jodhpur,56.6,819,Moderate
+Rajasthan,Karauli,72.39,467,Good
+Rajasthan,Khairthal-Tijara,59.35,405,Moderate
+Rajasthan,Kota,74.45,469,Good
+Rajasthan,Kotputli-Behror,67.07,415,Good
+Rajasthan,Nagaur,64.25,520,Good
+Rajasthan,Pali,66.92,571,Good
+Rajasthan,Phalodi,54.73,423,Moderate
+Rajasthan,Pratapgarh,63.77,544,Good
+Rajasthan,Rajsamand,75.02,606,Good
+Rajasthan,Salumbar,69.89,321,Good
+Rajasthan,Sawai Madhopur,67.35,549,Good
+Rajasthan,Sikar,74.05,833,Good
+Rajasthan,Sirohi,68.36,368,Good
+Rajasthan,Tonk,68.07,701,Good
+Rajasthan,Udaipur,69.26,1052,Good
+Sikkim,Gangtok,90.42,61,Excellent
+Sikkim,Gyalshing,91.79,68,Excellent
+Sikkim,Mangan,90.56,45,Excellent
+Sikkim,Namchi,85.86,136,Excellent
+Sikkim,Pakyong,92.48,47,Excellent
+Sikkim,Soreng,86.56,53,Excellent
+Tamil Nadu,Ariyalur,86.42,188,Excellent
+Tamil Nadu,Chengalpattu,71.02,452,Good
+Tamil Nadu,Coimbatore,76.46,244,Good
+Tamil Nadu,Cuddalore,82.54,609,Excellent
+Tamil Nadu,Dharmapuri,81.91,414,Excellent
+Tamil Nadu,Dindigul,76.49,248,Good
+Tamil Nadu,Erode,77.5,405,Good
+Tamil Nadu,Kallakurichi,79.47,456,Good
+Tamil Nadu,Kancheepuram,76.16,377,Good
+Tamil Nadu,Kanniyakumari,81.4,83,Excellent
+Tamil Nadu,Karur,74.53,198,Good
+Tamil Nadu,Krishnagiri,83.21,489,Excellent
+Tamil Nadu,Madurai,81.3,478,Excellent
+Tamil Nadu,Mayiladuthurai,81.41,258,Excellent
+Tamil Nadu,Nagapattinam,83.42,224,Excellent
+Tamil Nadu,Namakkal,73.62,441,Good
+Tamil Nadu,Perambalur,73.88,152,Good
+Tamil Nadu,Pudukkottai,84.42,689,Excellent
+Tamil Nadu,Ramanathapuram,78.13,347,Good
+Tamil Nadu,Ranipet,73.92,257,Good
+Tamil Nadu,Salem,82.13,581,Excellent
+Tamil Nadu,Sivaganga,80.07,474,Excellent
+Tamil Nadu,Tenkasi,80.55,217,Excellent
+Tamil Nadu,Thanjavur,79.82,735,Good
+Tamil Nadu,The Nilgiris,79.6,27,Good
+Tamil Nadu,Theni,75.29,83,Good
+Tamil Nadu,Thiruvallur,71.78,543,Good
+Tamil Nadu,Thiruvarur,76.64,353,Good
+Tamil Nadu,Thoothukkudi,74.26,431,Good
+Tamil Nadu,Tiruchirappalli,81.99,404,Excellent
+Tamil Nadu,Tirunelveli,79.2,314,Good
+Tamil Nadu,Tirupathur,75.87,177,Good
+Tamil Nadu,Tiruppur,70.88,301,Good
+Tamil Nadu,Tiruvannamalai,74.86,990,Good
+Tamil Nadu,Vellore,68.73,291,Good
+Tamil Nadu,Viluppuram,75.14,821,Good
+Tamil Nadu,Virudhunagar,72.05,487,Good
+Telangana,Adilabad,78.56,25,Good
+Telangana,Bhadradri Kothagudem,70.37,12,Good
+Telangana,Hanumakonda,49.53,11,Moderate
+Telangana,Jagitial,69.14,16,Good
+Telangana,Jangoan,82.69,8,Excellent
+Telangana,Jayashankar Bhupalapally,61.33,36,Good
+Telangana,Jogulamba Gadwal,83.72,18,Excellent
+Telangana,Kamareddy,85.83,13,Excellent
+Telangana,Karimnagar,57.77,19,Moderate
+Telangana,Khammam,70.3,19,Good
+Telangana,Kumuram Bheem Asifabad,57.05,47,Moderate
+Telangana,Mahabubabad,82.26,19,Excellent
+Telangana,Mahabubnagar,85.34,1,Excellent
+Telangana,Mancherial,57.98,21,Moderate
+Telangana,Medak,78.15,10,Good
+Telangana,Medchal Malkajgiri,78.66,14,Good
+Telangana,Mulugu,63.42,38,Good
+Telangana,Nagarkurnool,83.95,8,Excellent
+Telangana,Nalgonda,80.05,15,Excellent
+Telangana,Narayanpet,72.01,21,Good
+Telangana,Nirmal,64.24,13,Good
+Telangana,Nizamabad,85.02,7,Excellent
+Telangana,Peddapalli,59.31,7,Moderate
+Telangana,Rajanna Sircilla,55.72,8,Moderate
+Telangana,Ranga Reddy,75.65,7,Good
+Telangana,Sangareddy,76.91,18,Good
+Telangana,Siddipet,78.86,20,Good
+Telangana,Suryapet,83.76,54,Excellent
+Telangana,Vikarabad,74.52,19,Good
+Telangana,Wanaparthy,85.75,17,Excellent
+Telangana,Warangal,49.65,11,Moderate
+Telangana,Yadadri Bhuvanagiri,79.9,46,Good
+Tripura,Dhalai,81.95,123,Excellent
+Tripura,Gomati,87.76,114,Excellent
+Tripura,Khowai,88.57,70,Excellent
+Tripura,North Tripura,90.38,66,Excellent
+Tripura,Sepahijala,86.01,102,Excellent
+Tripura,South Tripura,85.84,107,Excellent
+Tripura,Unakoti,89.58,54,Excellent
+Tripura,West Tripura,88.07,80,Excellent
+Uttar Pradesh,Agra,78.41,240,Good
+Uttar Pradesh,Aligarh,65.24,180,Good
+Uttar Pradesh,Ambedkar Nagar,81.51,144,Excellent
+Uttar Pradesh,Amethi,78.62,208,Good
+Uttar Pradesh,Amroha,86.79,90,Excellent
+Uttar Pradesh,Auraiya,85.65,112,Excellent
+Uttar Pradesh,Ayodhya,74.37,176,Good
+Uttar Pradesh,Azamgarh,77.78,352,Good
+Uttar Pradesh,Baghpat,82.82,90,Excellent
+Uttar Pradesh,Bahraich,79.75,224,Good
+Uttar Pradesh,Ballia,80.47,249,Excellent
+Uttar Pradesh,Balrampur,73.61,56,Good
+Uttar Pradesh,Banda,81.75,53,Excellent
+Uttar Pradesh,Bara Banki,68.93,91,Good
+Uttar Pradesh,Bareilly,82.22,90,Excellent
+Uttar Pradesh,Basti,75.43,85,Good
+Uttar Pradesh,Bhadohi,83.04,30,Excellent
+Uttar Pradesh,Bijnor,85.91,66,Excellent
+Uttar Pradesh,Budaun,80.38,95,Excellent
+Uttar Pradesh,Bulandshahr,79.43,98,Good
+Uttar Pradesh,Chandauli,71.73,54,Good
+Uttar Pradesh,Chitrakoot,78.28,25,Good
+Uttar Pradesh,Deoria,89.95,97,Excellent
+Uttar Pradesh,Etah,74.92,48,Good
+Uttar Pradesh,Etawah,82.8,48,Excellent
+Uttar Pradesh,Farrukhabad,86.72,36,Excellent
+Uttar Pradesh,Fatehpur,83.56,80,Excellent
+Uttar Pradesh,Firozabad,76.5,54,Good
+Uttar Pradesh,Gautam Buddha Nagar,79.57,16,Good
+Uttar Pradesh,Ghaziabad,81.65,21,Excellent
+Uttar Pradesh,Ghazipur,75.92,96,Good
+Uttar Pradesh,Gonda,76.98,96,Good
+Uttar Pradesh,Gorakhpur,86.61,123,Excellent
+Uttar Pradesh,Hamirpur,82.26,35,Excellent
+Uttar Pradesh,Hapur,79.36,20,Good
+Uttar Pradesh,Hardoi,88.67,116,Excellent
+Uttar Pradesh,Hathras,76.01,42,Good
+Uttar Pradesh,Jalaun,86.42,55,Excellent
+Uttar Pradesh,Jaunpur,75.0,126,Good
+Uttar Pradesh,Jhansi,81.6,40,Excellent
+Uttar Pradesh,Kannauj,86.65,48,Excellent
+Uttar Pradesh,Kanpur Dehat,83.98,60,Excellent
+Uttar Pradesh,Kanpur Nagar,87.27,60,Excellent
+Uttar Pradesh,Kasganj,74.5,36,Good
+Uttar Pradesh,Kaushambi,84.59,48,Excellent
+Uttar Pradesh,Kheri,88.24,90,Excellent
+Uttar Pradesh,Kushinagar,82.33,84,Excellent
+Uttar Pradesh,Lalitpur,82.5,30,Excellent
+Uttar Pradesh,Lucknow,87.49,50,Excellent
+Uttar Pradesh,Mahoba,76.95,20,Good
+Uttar Pradesh,Mahrajganj,88.5,72,Excellent
+Uttar Pradesh,Mainpuri,76.62,54,Good
+Uttar Pradesh,Mathura,75.11,60,Good
+Uttar Pradesh,Mau,80.95,54,Excellent
+Uttar Pradesh,Meerut,87.19,72,Excellent
+Uttar Pradesh,Mirzapur,82.11,72,Excellent
+Uttar Pradesh,Moradabad,83.36,48,Excellent
+Uttar Pradesh,Muzaffarnagar,83.68,56,Excellent
+Uttar Pradesh,Pilibhit,80.8,36,Excellent
+Uttar Pradesh,Pratapgarh,87.9,102,Excellent
+Uttar Pradesh,Prayagraj,86.27,138,Excellent
+Uttar Pradesh,Rae Bareli,80.31,108,Excellent
+Uttar Pradesh,Rampur,73.27,30,Good
+Uttar Pradesh,Saharanpur,82.56,66,Excellent
+Uttar Pradesh,Sambhal,86.23,49,Excellent
+Uttar Pradesh,Sant Kabir Nagar,75.35,54,Good
+Uttar Pradesh,Shahjahanpur,85.31,90,Excellent
+Uttar Pradesh,Shamli,86.31,25,Excellent
+Uttar Pradesh,Shrawasti,79.6,25,Good
+Uttar Pradesh,Siddharthnagar,78.28,84,Good
+Uttar Pradesh,Sitapur,88.22,115,Excellent
+Uttar Pradesh,Sonbhadra,83.57,71,Excellent
+Uttar Pradesh,Sultanpur,76.97,83,Good
+Uttar Pradesh,Unnao,89.24,96,Excellent
+Uttar Pradesh,Varanasi,74.89,48,Good
+Uttarakhand,Almora,80.69,109,Excellent
+Uttarakhand,Bageshwar,86.85,47,Excellent
+Uttarakhand,Chamoli,87.57,89,Excellent
+Uttarakhand,Champawat,86.18,41,Excellent
+Uttarakhand,Dehradun,85.41,71,Excellent
+Uttarakhand,Haridwar,80.41,38,Excellent
+Uttarakhand,Nainital,85.26,79,Excellent
+Uttarakhand,Pauri Garhwal,78.87,177,Good
+Uttarakhand,Pithoragarh,83.84,81,Excellent
+Uttarakhand,Rudraprayag,84.96,31,Excellent
+Uttarakhand,Tehri Garhwal,79.69,93,Good
+Uttarakhand,Udham Singh Nagar,76.32,87,Good
+Uttarakhand,Uttarkashi,83.22,60,Excellent
+West Bengal,Alipurduar,83.22,161,Excellent
+West Bengal,Bankura,91.78,1703,Excellent
+West Bengal,Birbhum,83.86,1245,Excellent
+West Bengal,Cooch Behar,81.78,659,Excellent
+West Bengal,Dakshin Dinajpur,88.51,725,Excellent
+West Bengal,Darjeeling,77.65,207,Good
+West Bengal,Hooghly,88.52,1413,Excellent
+West Bengal,Howrah,88.65,591,Excellent
+West Bengal,Jalpaiguri,83.01,188,Excellent
+West Bengal,Jhargram,84.03,1272,Excellent
+West Bengal,Kalimpong,69.65,41,Good
+West Bengal,Malda,74.18,835,Good
+West Bengal,Murshidabad,86.44,1529,Excellent
+West Bengal,Nadia,85.8,801,Excellent
+West Bengal,North 24 Parganas,84.55,1174,Excellent
+West Bengal,Paschim Bardhaman,87.59,285,Excellent
+West Bengal,Paschim Medinipur,82.01,2582,Excellent
+West Bengal,Purba Bardhaman,87.58,1653,Excellent
+West Bengal,Purba Medinipur,92.82,1733,Excellent
+West Bengal,Purulia,86.57,1610,Excellent
+West Bengal,South 24 Parganas,84.09,1064,Excellent
+West Bengal,Uttar Dinajpur,87.52,739,Excellent

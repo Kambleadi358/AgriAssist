@@ -1,0 +1,32 @@
+{
+  "module": "AgriAssist-XAI Market Price Prediction",
+  "version": "1.0",
+  "status": "FROZEN",
+  "algorithm": "HistGradientBoostingRegressor",
+  "raw_features": 17,
+  "encoded_features": 59,
+  "target": "Modal Price (Rs./Quintal)",
+  "train_period": [
+    2020,
+    2021,
+    2022
+  ],
+  "validation_period": 2023,
+  "test_period": 2024,
+  "final_test_metrics": {
+    "R2": 0.9924483045966597,
+    "RMSE": 274.24046787474134,
+    "MAE": 111.90389536668427
+  },
+  "leakage": "PASSED",
+  "historical_features": [
+    "Price_Lag_1",
+    "Price_Lag_3",
+    "Price_Lag_6",
+    "Arrival_Lag_1",
+    "Price_Rolling_Mean_3",
+    "Price_Rolling_Mean_6",
+    "Price_Change_1"
+  ],
+  "notes": "Historical market price features use previous observations only. Current target price, Min Price and Max Price are excluded."
+}

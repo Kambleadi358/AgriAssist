@@ -1,0 +1,44 @@
+{
+  "categorical_features": [
+    "State_Key",
+    "District_Key",
+    "Season",
+    "Crop"
+  ],
+  "base_numeric_features": [
+    "Crop_Year"
+  ],
+  "weather_features": [
+    "Rainfall_season_mean",
+    "Rainfall_season_min",
+    "Rainfall_season_max",
+    "Rainfall_season_std",
+    "Rainfall_season_total",
+    "Max_Temp_season_mean",
+    "Max_Temp_season_min",
+    "Max_Temp_season_max",
+    "Max_Temp_season_std",
+    "Min_Temp_season_mean",
+    "Min_Temp_season_min",
+    "Min_Temp_season_max",
+    "Min_Temp_season_std",
+    "Mean_Temp_season_mean",
+    "Mean_Temp_season_min",
+    "Mean_Temp_season_max",
+    "Mean_Temp_season_std"
+  ],
+  "soil_features": [
+    "Nitrogen_Score",
+    "Phosphorus_Score",
+    "Potassium_Score",
+    "Organic Carbon_Score",
+    "Soil Ph_Score",
+    "Electrical Conductivity_Score",
+    "Boron_Score",
+    "Copper_Score",
+    "Iron_Score",
+    "Manganese_Score",
+    "Sulphur_Score",
+    "Zinc_Score"
+  ]
+}

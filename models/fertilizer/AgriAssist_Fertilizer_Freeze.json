@@ -1,0 +1,25 @@
+{
+  "module": "AgriAssist-F",
+  "version": "1.0",
+  "status": "FROZEN",
+  "canonical_package": true,
+  "created_at": "2026-08-22T08:35:06.492405",
+  "policy": {
+    "retrain_models": false,
+    "modify_frozen_models": false,
+    "future_fertilizer_price_forecast": false,
+    "synthetic_fertilizer_prices": false,
+    "fabricated_yield_effect": false,
+    "fake_shap_attribution": false
+  },
+  "verified_modules": [
+    "Historical fertilizer reference",
+    "Crop mapping",
+    "Area scaling",
+    "Fertilizer sensitivity",
+    "Fertilizer ranking",
+    "Fertilizer XAI",
+    "Marathi XAI",
+    "Safety audit"
+  ]
+}
