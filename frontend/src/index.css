@@ -1,0 +1,321 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+
+/* ─── Base ─────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
+.lang-mr { font-family: 'Noto Sans Devanagari', sans-serif; }
+
+/* ─── Warning banner ─────────────────────────────────────────────── */
+.warning-banner {
+  background: #fffbeb;
+  border: 1.5px solid #fbbf24;
+  border-radius: 0.75rem;
+  padding: 0.875rem 1rem;
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+.warning-banner-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 1px; }
+.warning-banner-title { font-weight: 700; color: #78350f; font-size: 0.875rem; margin-bottom: 0.2rem; }
+.warning-banner-body  { font-size: 0.8125rem; color: #92400e; line-height: 1.55; }
+
+/* ─── Error / out-of-coverage banner ────────────────────────────── */
+.error-banner {
+  background: #fef2f2;
+  border: 1.5px solid #dc2626;
+  border-radius: 0.75rem;
+  padding: 0.875rem 1rem;
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+.error-banner-title { font-weight: 700; color: #b91c1c; font-size: 0.875rem; }
+.error-banner-body  { font-size: 0.8125rem; color: #b91c1c; line-height: 1.55; }
+
+/* ─── Cards ──────────────────────────────────────────────────────── */
+.card {
+  background: white;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,.05);
+}
+.card-fallback {
+  background: #fffbeb;
+  border-color: #fbbf24;
+}
+
+/* ─── Status badges ──────────────────────────────────────────────── */
+.badge {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  font-size: 0.6875rem; font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  letter-spacing: 0.02em; white-space: nowrap;
+}
+.badge-green  { background: #dcfce7; color: #166534; }
+.badge-amber  { background: #fef3c7; color: #78350f; }
+.badge-red    { background: #fee2e2; color: #b91c1c; }
+.badge-blue   { background: #dbeafe; color: #1d4ed8; }
+.badge-slate  { background: #f1f5f9; color: #334155; }
+
+/* ─── Buttons ────────────────────────────────────────────────────── */
+.btn-primary {
+  background: #15803d;
+  color: white; font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 0.75rem;
+  border: none; cursor: pointer;
+  font-size: 0.9375rem;
+  transition: background .15s, transform .1s;
+  display: inline-flex; align-items: center; gap: 0.5rem;
+}
+.btn-primary:hover  { background: #166534; transform: translateY(-1px); }
+.btn-primary:active { transform: translateY(0); }
+.btn-primary:disabled { background: #64748b; cursor: not-allowed; transform: none; }
+
+.btn-secondary {
+  background: white; color: #334155; font-weight: 600;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.75rem;
+  border: 1.5px solid #e2e8f0; cursor: pointer;
+  font-size: 0.875rem; transition: background .15s, border-color .15s;
+}
+.btn-secondary:hover { background: #f8fafc; border-color: #cbd5e1; }
+
+.btn-icon {
+  background: white; color: #334155;
+  padding: 0.5rem; border-radius: 0.625rem;
+  border: 1.5px solid #e2e8f0; cursor: pointer;
+  font-size: 1rem; transition: background .15s;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.btn-icon:hover { background: #f1f5f9; }
+
+/* ─── Adjust buttons (what-if ±) ─────────────────────────────────── */
+.adj-btn {
+  background: #f1f5f9; color: #15803d;
+  font-size: 1.1rem; font-weight: 700;
+  width: 2.25rem; height: 2.25rem;
+  border-radius: 0.5rem;
+  border: 1.5px solid #e2e8f0;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+  transition: background .12s;
+  flex-shrink: 0;
+}
+.adj-btn:hover { background: #dcfce7; border-color: #16a34a; }
+.adj-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* ─── Form inputs ────────────────────────────────────────────────── */
+.form-label {
+  display: block; font-size: 0.8125rem; font-weight: 600;
+  color: #334155; margin-bottom: 0.375rem;
+}
+.form-input {
+  width: 100%; border: 1.5px solid #e2e8f0;
+  border-radius: 0.625rem; padding: 0.625rem 0.875rem;
+  font-size: 0.9375rem; color: #0f172a; background: white;
+  outline: none; transition: border-color .15s, box-shadow .15s;
+  appearance: none; font-family: inherit;
+}
+.form-input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22,163,74,.15);
+}
+.form-input::placeholder { color: #94a3b8; }
+select.form-input { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.625rem center; background-size: 1.125rem; padding-right: 2.25rem; }
+
+/* ─── Skeleton ───────────────────────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+  border-radius: 0.5rem;
+}
+
+/* ─── Crop card ──────────────────────────────────────────────────── */
+.crop-card {
+  border: 1.5px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 1.125rem 1.25rem;
+  background: white;
+  cursor: pointer;
+  transition: box-shadow .15s, border-color .15s, transform .12s;
+  position: relative;
+}
+.crop-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,.10);
+  border-color: #16a34a;
+  transform: translateY(-2px);
+}
+.crop-card.crop-card-warning { background: #fffbeb; border-color: #fbbf24; }
+.crop-card.crop-card-warning:hover { border-color: #d97706; }
+
+/* ─── Language toggle ────────────────────────────────────────────── */
+.lang-toggle {
+  display: flex;
+  background: #f1f5f9;
+  border-radius: 9999px;
+  padding: 3px; gap: 2px;
+}
+.lang-toggle button {
+  padding: 0.35rem 1rem;
+  border-radius: 9999px; border: none;
+  font-size: 0.8125rem; font-weight: 600;
+  cursor: pointer;
+  transition: background .15s, color .15s;
+  background: transparent; color: #64748b;
+}
+.lang-toggle button.active {
+  background: white; color: #166534;
+  box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+/* ─── Step bar ───────────────────────────────────────────────────── */
+.step-bar { display: flex; align-items: center; }
+.step-dot {
+  width: 2rem; height: 2rem; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.8125rem; font-weight: 700;
+  border: 2px solid #e2e8f0;
+  background: white; color: #94a3b8; flex-shrink: 0;
+  transition: all .2s;
+}
+.step-dot.active { border-color: #16a34a; color: #15803d; background: #f0fdf4; }
+.step-dot.done   { background: #16a34a; border-color: #16a34a; color: white; }
+.step-line       { flex: 1; height: 2px; background: #e2e8f0; transition: background .3s; }
+.step-line.done  { background: #22c55e; }
+.step-label      { font-size: 0.625rem; font-weight: 600; color: #94a3b8; margin-top: 0.25rem; text-align: center; }
+.step-label.active { color: #15803d; }
+.step-label.done   { color: #166534; }
+
+/* ─── Divider ────────────────────────────────────────────────────── */
+.divider { border: none; border-top: 1px solid #e2e8f0; margin: 1rem 0; }
+
+/* ─── Data row ───────────────────────────────────────────────────── */
+.data-row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.375rem 0; }
+.data-row-label { font-size: 0.8125rem; color: #475569; }
+.data-row-value { font-size: 0.9375rem; font-weight: 600; color: #0f172a; }
+
+/* ─── Risk chip ──────────────────────────────────────────────────── */
+.risk-low    { background: #dcfce7; color: #166534; }
+.risk-medium { background: #fef3c7; color: #92400e; }
+.risk-high   { background: #fee2e2; color: #b91c1c; }
+
+/* ─── Risk meter card ────────────────────────────────────────────── */
+.risk-meter-wrap {
+  border: 2px solid #e2e8f0;
+  border-radius: 0.875rem;
+  padding: 1rem 1.125rem;
+  background: white;
+}
+
+/* ─── LOSS banner ────────────────────────────────────────────────── */
+.loss-banner {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  background: #7f1d1d;
+  color: white;
+  border-radius: 0.75rem;
+  padding: 0.875rem 1rem;
+  font-weight: 700;
+}
+
+/* ─── Profit / loss text colours ─────────────────────────────────── */
+.profit-value { color: #14532d !important; }
+.loss-value   { color: #dc2626 !important; }
+
+/* ─── Section icon spacing ───────────────────────────────────────── */
+.section-icon { margin-right: 0.35rem; }
+
+/* ─── PDF Save button ────────────────────────────────────────────── */
+.btn-pdf {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: #1d4ed8;
+  color: white; font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 0.625rem;
+  border: none; cursor: pointer;
+  font-size: 0.8125rem;
+  transition: background .15s, transform .1s;
+}
+.btn-pdf:hover  { background: #1e40af; transform: translateY(-1px); }
+.btn-pdf:active { transform: translateY(0); }
+
+/* ─── Input field alias (legacy compatibility) ───────────────────── */
+.input-field { width: 100%; border: 1.5px solid #e2e8f0; border-radius: 0.625rem; padding: 0.5rem 0.75rem; font-size: 0.9rem; color: #0f172a; background: white; outline: none; font-family: inherit; transition: border-color .15s; }
+.input-field:focus { border-color: #16a34a; box-shadow: 0 0 0 3px rgba(22,163,74,.12); }
+
+/* ─── Section header ─────────────────────────────────────────────── */
+.section-title { font-size: 1rem; font-weight: 700; color: #1e293b; margin-bottom: 0.75rem; }
+.section-subtitle { font-size: 0.8rem; color: #64748b; margin-top: -0.5rem; margin-bottom: 0.75rem; }
+
+/* ─── Spinner ────────────────────────────────────────────────────── */
+@keyframes spin { to { transform: rotate(360deg); } }
+.spinner {
+  width: 1.25rem; height: 1.25rem;
+  border: 2.5px solid rgba(255,255,255,.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+  display: inline-block;
+}
+
+/* ─── Citation badge ─────────────────────────────────────────────── */
+.citation-badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  font-size: 0.75rem; font-weight: 500;
+  color: #1d4ed8; background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 0.5rem;
+  padding: 0.3rem 0.65rem;
+}
+
+/* ─── Print & PDF Export Styles ──────────────────────────────────── */
+.print-only { display: none; }
+
+@media print {
+  header, .no-print, button, .lang-toggle, .step-bar, .btn-pdf { display: none !important; }
+  .print-only { display: block !important; }
+  body { background: white !important; color: #0f172a !important; font-size: 10.5pt; }
+  main { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+  .card { border: 1px solid #cbd5e1 !important; box-shadow: none !important; break-inside: avoid; margin-bottom: 0.75rem !important; }
+  .risk-meter-wrap { border: 1.5px solid #cbd5e1 !important; }
+  .loss-banner { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* PDF header */
+  .pdf-header {
+    display: flex !important;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #14532d;
+    margin-bottom: 1rem;
+  }
+  .pdf-header-text { flex: 1; }
+  .pdf-header-meta { text-align: right; font-size: 9pt; }
+
+  /* PDF footer */
+  .pdf-footer {
+    display: block !important;
+    margin-top: 1.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #e2e8f0;
+    font-size: 7.5pt;
+    color: #94a3b8;
+    text-align: center;
+  }
+}
+
