@@ -1,0 +1,204 @@
+{
+  "module": "AgriAssist-XAI Crop Recommendation",
+  "version": "1.0",
+  "algorithm": "RandomForestClassifier",
+  "input_features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "target": "label",
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "number_of_classes": 22,
+  "canonical_aliases": {
+    "apple": {
+      "model_label": "apple",
+      "canonical_name": "Apple",
+      "marathi_name": "सफरचंद",
+      "category": "Fruit"
+    },
+    "banana": {
+      "model_label": "banana",
+      "canonical_name": "Banana",
+      "marathi_name": "केळी",
+      "category": "Fruit"
+    },
+    "blackgram": {
+      "model_label": "blackgram",
+      "canonical_name": "Black Gram / Urad",
+      "marathi_name": "उडीद",
+      "category": "Pulse"
+    },
+    "chickpea": {
+      "model_label": "chickpea",
+      "canonical_name": "Chickpea / Gram",
+      "marathi_name": "हरभरा",
+      "category": "Pulse"
+    },
+    "coconut": {
+      "model_label": "coconut",
+      "canonical_name": "Coconut",
+      "marathi_name": "नारळ",
+      "category": "Horticulture"
+    },
+    "coffee": {
+      "model_label": "coffee",
+      "canonical_name": "Coffee",
+      "marathi_name": "कॉफी",
+      "category": "Plantation"
+    },
+    "cotton": {
+      "model_label": "cotton",
+      "canonical_name": "Cotton",
+      "marathi_name": "कापूस",
+      "category": "Commercial Crop"
+    },
+    "grapes": {
+      "model_label": "grapes",
+      "canonical_name": "Grapes",
+      "marathi_name": "द्राक्षे",
+      "category": "Fruit"
+    },
+    "jute": {
+      "model_label": "jute",
+      "canonical_name": "Jute",
+      "marathi_name": "ताग",
+      "category": "Commercial Crop"
+    },
+    "kidneybeans": {
+      "model_label": "kidneybeans",
+      "canonical_name": "Kidney Beans",
+      "marathi_name": "राजमा",
+      "category": "Pulse"
+    },
+    "lentil": {
+      "model_label": "lentil",
+      "canonical_name": "Lentil",
+      "marathi_name": "मसूर",
+      "category": "Pulse"
+    },
+    "maize": {
+      "model_label": "maize",
+      "canonical_name": "Maize / Corn",
+      "marathi_name": "मका",
+      "category": "Cereal"
+    },
+    "mango": {
+      "model_label": "mango",
+      "canonical_name": "Mango",
+      "marathi_name": "आंबा",
+      "category": "Fruit"
+    },
+    "mothbeans": {
+      "model_label": "mothbeans",
+      "canonical_name": "Moth Bean",
+      "marathi_name": "मटकी",
+      "category": "Pulse"
+    },
+    "mungbean": {
+      "model_label": "mungbean",
+      "canonical_name": "Green Gram / Moong",
+      "marathi_name": "मूग",
+      "category": "Pulse"
+    },
+    "muskmelon": {
+      "model_label": "muskmelon",
+      "canonical_name": "Muskmelon",
+      "marathi_name": "खरबूज",
+      "category": "Fruit"
+    },
+    "orange": {
+      "model_label": "orange",
+      "canonical_name": "Orange",
+      "marathi_name": "संत्रे",
+      "category": "Fruit"
+    },
+    "papaya": {
+      "model_label": "papaya",
+      "canonical_name": "Papaya",
+      "marathi_name": "पपई",
+      "category": "Fruit"
+    },
+    "pigeonpeas": {
+      "model_label": "pigeonpeas",
+      "canonical_name": "Pigeon Pea / Tur",
+      "marathi_name": "तूर",
+      "category": "Pulse"
+    },
+    "pomegranate": {
+      "model_label": "pomegranate",
+      "canonical_name": "Pomegranate",
+      "marathi_name": "डाळिंब",
+      "category": "Fruit"
+    },
+    "rice": {
+      "model_label": "rice",
+      "canonical_name": "Rice",
+      "marathi_name": "भात / तांदूळ",
+      "category": "Cereal"
+    },
+    "watermelon": {
+      "model_label": "watermelon",
+      "canonical_name": "Watermelon",
+      "marathi_name": "कलिंगड",
+      "category": "Fruit"
+    }
+  },
+  "validation": {
+    "holdout_accuracy": 0.995455,
+    "holdout_macro_precision": 0.995671,
+    "holdout_macro_recall": 0.995455,
+    "holdout_macro_f1": 0.995452,
+    "cross_validation_mean_accuracy": 0.995,
+    "cross_validation_std_accuracy": 0.002963,
+    "cross_validation_mean_macro_f1": 0.994993,
+    "cross_validation_std_macro_f1": 0.002966
+  },
+  "selected_configuration": {
+    "name": "RF_A",
+    "n_estimators": 400,
+    "max_depth": null,
+    "min_samples_leaf": 1
+  },
+  "agriassist_context": {
+    "weather_mapping_available": true,
+    "master_weather_available": true,
+    "soil_profile_available": true,
+    "location_context_available": true
+  },
+  "limitations": [
+    "Core RF model was trained on the 7-feature crop recommendation dataset.",
+    "The core model is not retrained with State/District/Season.",
+    "INDmet master weather does not directly provide humidity.",
+    "Soil scores are not equivalent to raw N/P/K laboratory concentrations.",
+    "Soil pH score is not equivalent to measured numeric pH.",
+    "Unsupported crops are not force-mapped to existing classes."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "module": "AgriAssist-XAI Crop Recommendation",
+  "version": "1.0",
+  "status": "FROZEN",
+  "model": "RandomForestClassifier",
+  "training_records": 2200,
+  "feature_count": 7,
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "target": "label",
+  "crop_classes": 22,
+  "holdout_test_size": 0.2,
+  "holdout_accuracy": 0.9954545454545455,
+  "holdout_macro_f1": 0.9954517027687758,
+  "cv_mean_accuracy": 0.9949999999999999,
+  "cv_mean_macro_f1": 0.9949934532732992,
+  "random_state": 42,
+  "outputs": [
+    "Recommended crop",
+    "Model probability",
+    "Top-3 recommendations",
+    "Input validation",
+    "Explanation"
+  ],
+  "important_note": "Model probability is not equivalent to real-world crop success probability."
+}
